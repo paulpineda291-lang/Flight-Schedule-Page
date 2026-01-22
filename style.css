@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f6f8;
+    color: #ffffff;
+}
+
+header, footer {
+    background: #d8d0c5;
+    color: rgb(8, 8, 8);
+    padding: 15px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+header span {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.creator {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+
+main {
+    padding: 20px;
+}
+
+h2 {
+    color: #003366;
+    margin: 40px 0 15px;
+    border-left: 5px solid #003366;
+    padding-left: 10px;
+}
+
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: rgb(28, 68, 87);
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgb(255, 255, 255);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgb(240, 240, 240);
+}
+
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+    color: #ffffff;
+    font-size: 18px;
+}
+
+.card p {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+.flight {
+    font-weight: bold;
+    font-size: 15px;
+    color: #fcf5f5;
+}
+
+
+.badge {
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 6px;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.ontime {
+    background: #28a745;
+    color: white;
+}
+
+.boarding {
+    background: #ffc107;
+    color: #ffffff;
+}
+
+@media (max-width: 500px) {
+    header h1 {
+        font-size: 20px;
+    }
+
+    .card img {
+        height: 120px;
+    }
+}
